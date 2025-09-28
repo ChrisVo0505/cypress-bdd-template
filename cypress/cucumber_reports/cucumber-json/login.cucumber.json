@@ -1,0 +1,58 @@
+[
+  {
+    "description": "    As an abnormal user\n    I want to check login function to use gmail\n\n    Rules:",
+    "keyword": "Feature",
+    "name": "Login To Use Gmail",
+    "line": 1,
+    "id": "login-to-use-gmail",
+    "tags": [],
+    "uri": "login.feature",
+    "elements": [
+      {
+        "id": "login-to-use-gmail;login",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Login",
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 10
+          }
+        ],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I Open Bing Page",
+            "result": {
+              "status": "passed",
+              "duration": 418000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I Input \"Cypress\" To Search",
+            "result": {
+              "status": "passed",
+              "duration": 1627000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 14,
+            "name": "I Confirm 1st Result \"Testing Frameworks for Javascript | Write, Run, Debug | Cypress\"",
+            "result": {
+              "status": "passed",
+              "duration": 7418000000
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
